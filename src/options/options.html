@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>Extension Scaffold 配置</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Extension Scaffold 配置</h1>
+
+      <label class="row checkbox">
+        <input id="enabled" type="checkbox" />
+        <span>启用插件内定时</span>
+      </label>
+      <label class="row">
+        <span>每天执行时间</span>
+        <input id="scheduleTime" type="time" />
+      </label>
+      <label class="row checkbox">
+        <input id="autoOpenTargetPage" type="checkbox" />
+        <span>没有目标页面时自动打开</span>
+      </label>
+      <label class="row">
+        <span>目标页面 URL</span>
+        <input id="targetUrl" type="url" />
+      </label>
+      <button id="save">保存配置</button>
+      <div id="message" class="message"></div>
+
+      <section>
+        <h2>运行状态</h2>
+        <div class="result-grid">
+          <div>
+            <div class="label">当前状态</div>
+            <div id="status" class="value">-</div>
+          </div>
+          <div>
+            <div class="label">最近消息</div>
+            <div id="lastMessage" class="value">-</div>
+          </div>
+          <div>
+            <div class="label">更新时间</div>
+            <div id="updatedAt" class="value mono">-</div>
+          </div>
+        </div>
+        <div class="label">最近事件（最新 20 条）</div>
+        <pre id="recentEvents" class="code">-</pre>
+      </section>
+
+      <section>
+        <h2>说明</h2>
+        <p>每天在指定时间自动执行一次。Chrome 必须保持运行状态。</p>
+        <p>这是一个通用扩展框架，你需要根据实际需求实现 scheduler.js 中的业务流程和 content.js 中的页面交互逻辑。</p>
+      </section>
+    </main>
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>Extension Scaffold</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Extension Scaffold</h1>
+
+      <div class="status">
+        <div class="label">当前状态</div>
+        <div id="status" class="value">读取中...</div>
+      </div>
+      <div class="status">
+        <div class="label">最近消息</div>
+        <div id="message" class="value">-</div>
+      </div>
+      <div class="status">
+        <div class="label">最近 runId</div>
+        <div id="runId" class="value mono">-</div>
+      </div>
+      <div class="status">
+        <div class="label">更新时间</div>
+        <div id="updatedAt" class="value mono">-</div>
+      </div>
+
+      <button id="runOnce">运行一次</button>
+      <button id="cancelRun" class="danger">停止当前运行</button>
+      <button id="exportData" class="secondary">导出已缓存数据</button>
+      <button id="openOptions" class="secondary">打开配置</button>
+      <div id="hint" class="hint"></div>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
